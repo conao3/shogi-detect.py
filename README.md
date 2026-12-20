@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner.png" alt="Shogi Piece Detection: Recognize shogi pieces from broadcast video frames with AI" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="shogi-detect.py: Recognize shogi pieces from broadcast video frames with AI" width="880"></p>
 
 <p align="center"><strong>Recognize shogi pieces from broadcast video frames with AI</strong></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><a href="#overview">Overview</a> | <a href="#methodology">Methodology</a> | <a href="#key-findings">Key Findings</a> | <a href="#resources">Resources</a> | <a href="#license">License</a></p>
 
-<h1>Shogi Piece Detection</h1>
+<h1>shogi-detect.py</h1>
 
 A machine learning project for recognizing shogi (Japanese chess) pieces from broadcast images using Microsoft Azure Custom Vision.
 
